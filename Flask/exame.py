@@ -17,7 +17,7 @@ def mostrar_dispositivos_html():
         <title>Listado de Dispositivos</title>
         <style>
             .dispositivo {
-                color: green;
+                color-font: green;
                 font-family: Arial;
                 background: yellow;
                 border: 5px solid #000000;
